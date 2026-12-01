@@ -142,7 +142,7 @@ Discussions were not searched, and an item the GitHub search index does not retu
 
 ## Who keeps this
 
-[SpecStream](https://specstream.ai), the live web data engine. Its Search API answers the Custom Search JSON API's calls on the same path and in the same JSON, at $5 per 1,000 searches. New accounts get $10 of credit with no card.
+[SpecStream](https://specstream.ai), the live web data engine. Its Search API answers the Custom Search JSON API's calls on the same path and in the same JSON, at $5 per 1,000 searches. New accounts get $2 of credit with no card.
 
 1. [Migration guide for the Custom Search JSON API](https://specstream.ai/migrate/google-custom-search)
 2. [The 38 projects, with the line in each](https://specstream.ai/google-custom-search-api-open-source-apps)
