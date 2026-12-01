@@ -142,7 +142,7 @@ Discussions were not searched, and an item the GitHub search index does not retu
 
 ## Who keeps this
 
-[SpecStream](https://specstream.ai), the live web data engine. Its Search API answers the Custom Search JSON API's calls on the same path and in the same JSON, at $5 per 1,000 searches. New accounts get $2 of credit with no card.
+[SpecStream](https://specstream.ai), the live web data engine. Its Search API answers the Custom Search JSON API's calls on the same path and in the same JSON, at $1 per 1,000 searches on the fast tier with a 938 ms median, against $5 per 1,000 at Google. New accounts get $2 of free credit, enough for 2,000 searches, with no card. The same one line change moves a Tavily, Exa or Firecrawl client: [70+ migration guides](https://specstream.ai/migrate).
 
 1. [Migration guide for the Custom Search JSON API](https://specstream.ai/migrate/google-custom-search)
 2. [The 38 projects, with the line in each](https://specstream.ai/google-custom-search-api-open-source-apps)
