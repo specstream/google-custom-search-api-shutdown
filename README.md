@@ -142,7 +142,7 @@ Discussions were not searched, and an item the GitHub search index does not retu
 
 ## Who keeps this
 
-[SpecStream](https://specstream.ai), the live web data engine. Its Search API answers the Custom Search JSON API's calls on the same path and in the same JSON, at $1 per 1,000 searches on the fast tier with a 938 ms median, against $5 per 1,000 at Google. New accounts get $2 of free credit, enough for 2,000 searches, with no card. The same one line change moves a Tavily, Exa or Firecrawl client: [70+ migration guides](https://specstream.ai/migrate).
+[SpecStream](https://specstream.ai), the live web data engine. Its Search API answers the Custom Search JSON API's calls on the same path and in the same JSON, at $1 per 1,000 searches on the fast tier with a 937 ms median, against $5 per 1,000 at Google. New accounts get $2 of free credit, enough for 2,000 searches, with no card. The same one line change moves a Tavily, Exa or Firecrawl client: [70+ migration guides](https://specstream.ai/migrate).
 
 1. [Migration guide for the Custom Search JSON API](https://specstream.ai/migrate/google-custom-search)
 2. [The 38 projects, with the line in each](https://specstream.ai/google-custom-search-api-open-source-apps)
@@ -155,7 +155,7 @@ Discussions were not searched, and an item the GitHub search index does not retu
 * Live web search and page text inside Clay tables: [specstream.ai/integrations/clay](https://specstream.ai/integrations/clay)
 * Current offers: [specstream.ai/deals](https://specstream.ai/deals)
 * Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
-* Monthly plans: Starter $49, Growth $199, Scale $499 and Enterprise from $2,500, each fee paid back as API credit. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## License
 
