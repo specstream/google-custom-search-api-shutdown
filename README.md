@@ -148,6 +148,15 @@ Discussions were not searched, and an item the GitHub search index does not retu
 2. [The 38 projects, with the line in each](https://specstream.ai/google-custom-search-api-open-source-apps)
 3. [The blog post on the end of the API and these apps](https://specstream.ai/blog/google-custom-search-api-ends-open-source-apps)
 
+## Compare and switch
+
+* Side by side: [SerpApi alternative](https://specstream.ai/alternatives/serpapi), [Exa alternative](https://specstream.ai/alternatives/exa), [Tavily alternative](https://specstream.ai/alternatives/tavily), [Firecrawl alternative](https://specstream.ai/alternatives/firecrawl)
+* Scores and method on public benchmarks: [specstream.ai/benchmarks](https://specstream.ai/benchmarks)
+* Live web search and page text inside Clay tables: [specstream.ai/integrations/clay](https://specstream.ai/integrations/clay)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Monthly plans: Starter $49, Growth $199, Scale $499 and Enterprise from $2,500, each fee paid back as API credit. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
+
 ## License
 
 `check.py` is under the MIT license in [LICENSE](LICENSE). The data in `projects.json` and `projects.csv` is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "SpecStream".
